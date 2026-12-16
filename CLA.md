@@ -1,12 +1,12 @@
 # Contributor License Agreement
 
-By submitting a contribution to Desktop Narrator, you agree to the following:
+By submitting a contribution to Perch, you agree to the following:
 
 1. You grant Josh Rogers ("the Project Owner") a perpetual, worldwide,
    non-exclusive, royalty-free, irrevocable license to use, reproduce,
    modify, distribute, sublicense, and relicense your contribution under any
    license terms, including proprietary/commercial terms, as part of or in
-   connection with the Desktop Narrator project.
+   connection with the Perch project.
 2. You retain copyright in your contribution. This agreement does not
    transfer ownership.
 3. You represent that you are legally entitled to grant the above license,

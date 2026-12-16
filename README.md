@@ -1,4 +1,4 @@
-# Desktop Narrator
+# Perch
 
 A local agent watches a desktop continuously and narrates it as a timestamped
 text event stream. A smarter remote LLM follows the narration cheaply and

@@ -1,4 +1,4 @@
-# Desktop Narrator — Spec (Rev A, Dec 16, 2026)
+# Perch — Spec (Rev A, Dec 16, 2026)
 
 ## Idea
 
